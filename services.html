@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="InnovInfo Services - Strategic Coaching, Digital Transformation, Agile Leadership, AI-Powered Solutions, SaaS Development for Startups, MSMEs, and Enterprises.">
+    <meta name="keywords" content="strategic coaching, digital transformation consulting, agile project leadership, AI solutions, SaaS development, workflow automation, team empowerment, business process optimization">
+    <title>Services - InnovInfo | Strategic Coaching & Digital Transformation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-primary': '#0ea5e9',
+                        'brand-hover': 'rgba(14, 165, 233, 0.8)',
+                        'brand-active': 'rgba(14, 165, 233, 0.6)',
+                        'bg-dark': '#1a1c1b',
+                        'bg-card': '#302f2c',
+                        'text-light': '#d9fb06',
+                        'text-secondary': '#888680',
+                        'text-muted': '#302f2c'
+                    },
+                    fontFamily: {
+                        'grotesk': ['Arial', 'sans-serif'],
+                        'inter': ['Inter', 'Arial', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap');
+        
+        .btn-primary {
+            background: #0ea5e9;
+            color: #1a1c1b;
+            border: none;
+            border-radius: 10rem;
+            padding: 1em 1.5em;
+            font-family: 'Inter', Arial, sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            min-height: 48px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1.1em;
+            letter-spacing: -0.04em;
+            text-transform: uppercase;
+        }
+        
+        .btn-primary:hover {
+            transform: scale(1.02);
+            opacity: 0.9;
+        }
+        
+        .nav-link {
+            color: #ffffff;
+            text-decoration: none;
+            font-family: 'Inter', Arial, sans-serif;
+            font-size: 1rem;
+            font-weight: 500;
+            padding: 1em 1.5em;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .nav-link:hover {
+            color: #0ea5e9;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-white font-inter">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-slate-950/90 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <img src="https://customer-assets.emergentagent.com/job_9f8d7f55-6f50-4e27-8fe8-358347e5ec7a/artifacts/9zexhgg2_02.png" alt="InnovInfo Logo" class="h-12 w-auto">
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex space-x-1">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="#services" class="nav-link text-brand-primary">Services</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="contact.html" class="btn-primary">Free Strategy Session</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-white p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <div class="flex flex-col space-y-2">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="#services" class="nav-link text-brand-primary">Services</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <a href="contact.html" class="btn-primary mt-4">Free Strategy Session</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="services" class="pt-32 pb-20 bg-gradient-to-br from-slate-950 to-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h1 class="text-5xl lg:text-6xl font-black text-white mb-6">Our Services</h1>
+                <p class="text-2xl text-brand-primary font-semibold max-w-4xl mx-auto">
+                    Unlock Sustainable Growth—The Right Way
+                </p>
+                <p class="text-lg text-gray-400 mt-4 max-w-3xl mx-auto">
+                    Choose people-first coaching, digital transformation, or technology-driven solutions—each tailored for ambitious startups, MSMEs, and growing businesses.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="py-20 bg-slate-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-3 gap-8 mb-20">
+                <div class="bg-slate-900 rounded-xl p-8 border border-slate-700 hover:border-brand-primary transition-all text-center">
+                    <div class="w-20 h-20 bg-brand-primary rounded-lg flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-slate-950" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C13.1 2 14 2.9 14 4C14 5.1 13.1 6 12 6C10.9 6 10 5.1 10 4C10 2.9 10.9 2 12 2ZM21 9V7L15 1H5C3.89 1 3 1.89 3 3V19C3 20.1 3.9 21 5 21H11V19H5V5H13V9H21Z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">People-First Coaching</h3>
+                    <p class="text-gray-400">Strategic delivery coaching, team alignment, and leadership development for high-velocity performance.</p>
+                </div>
+                
+                <div class="bg-slate-900 rounded-xl p-8 border border-slate-700 hover:border-brand-primary transition-all text-center">
+                    <div class="w-20 h-20 bg-brand-primary rounded-lg flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-slate-950" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M21 16.5C21 16.88 20.79 17.21 20.47 17.38L12.57 21.82C12.41 21.94 12.21 22 12 22C11.79 22 11.59 21.94 11.43 21.82L3.53 17.38C3.21 17.21 3 16.88 3 16.5V7.5C3 7.12 3.21 6.79 3.53 6.62L11.43 2.18C11.59 2.06 11.79 2 12 2C12.21 2 12.41 2.06 12.57 2.18L20.47 6.62C20.79 6.79 21 7.12 21 7.5V16.5Z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Digital Transformation</h3>
+                    <p class="text-gray-400">Workflow optimization, process automation, and AI-powered solutions for operational excellence.</p>
+                </div>
+                
+                <div class="bg-slate-900 rounded-xl p-8 border border-slate-700 hover:border-brand-primary transition-all text-center">
+                    <div class="w-20 h-20 bg-brand-primary rounded-lg flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-slate-950" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7V10C2 16 6 20.5 12 22C18 20.5 22 16 22 10V7L12 2Z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Technology Solutions</h3>
+                    <p class="text-gray-400">Custom SaaS development, MVP creation, and scalable digital platforms tailored to your needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategic Coaching -->
+    <section id="coaching" class="py-20 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8">
+                    <h2 class="text-4xl lg:text-5xl font-black text-white">Strategic Coaching & Mentoring</h2>
+                    <p class="text-xl text-gray-400">
+                        Build Future-Ready Teams with proven coaching methodologies and team alignment strategies.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-3 h-3 bg-brand-primary rounded-full mt-2"></div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Accelerate Results—10×</h4>
+                                <p class="text-gray-400">Move from gridlock to high-velocity execution using shift-left thinking and personalized mentoring.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-3 h-3 bg-brand-primary rounded-full mt-2"></div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Gain Stakeholder Confidence</h4>
+                                <p class="text-gray-400">Empower leaders and product teams to deliver with clarity, energy, and measurable impact.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-3 h-3 bg-brand-primary rounded-full mt-2"></div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Feedforward Methodology</h4>
+                                <p class="text-gray-400">Future-focused feedback systems that build psychological safety and drive performance.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="contact.html" class="btn-primary">Book Free Coaching Session</a>
+                </div>
+                
+                <div class="bg-slate-950 rounded-xl p-8 border border-slate-700">
+                    <h3 class="text-2xl font-bold text-brand-primary mb-6">Who It's For</h3>
+                    
+                    <div class="space-y-8">
+                        <div>
+                            <h4 class="text-lg font-semibold text-white mb-3">For Startups</h4>
+                            <ul class="space-y-2 text-gray-400">
+                                <li>• Launch, pivot, and validate with rapid feedback</li>
+                                <li>• Align founding teams and first hires for fast iteration</li>
+                                <li>• Build investor confidence with visible progress</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-lg font-semibold text-white mb-3">For MSMEs</h4>
+                            <ul class="space-y-2 text-gray-400">
+                                <li>• Upskill managers to lead digital change</li>
+                                <li>• Remove delivery blockages and boost productivity</li>
+                                <li>• Move from "firefighting" to goal-driven culture</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-lg font-semibold text-white mb-3">For Enterprises</h4>
+                            <ul class="space-y-2 text-gray-400">
+                                <li>• Executive coaching to drive transformation</li>
+                                <li>• Cross-team coaching for scale-up initiatives</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 p-4 bg-slate-800 rounded-lg">
+                        <p class="text-gray-300 italic">"Priya's coaching turned our chaos into focus—we delivered in weeks, not months."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Transformation -->
+    <section id="digital" class="py-20 bg-slate-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="bg-slate-900 rounded-xl p-8 border border-slate-700">
+                    <h3 class="text-2xl font-bold text-brand-primary mb-6">What You Get</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-brand-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-4 h-4 text-slate-950" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M9 12L11 14L15 10"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Find & Fix Workflow Bottlenecks</h4>
+                                <p class="text-gray-400">In-depth workflow diagnostics to uncover hidden inefficiencies and deploy practical AI solutions.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-brand-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-4 h-4 text-slate-950" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M9 12L11 14L15 10"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Boost Efficiency—Reduce Waste</h4>
+                                <p class="text-gray-400">Embed scalable, feedback-driven systems for lasting operational improvements.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-brand-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-4 h-4 text-slate-950" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M9 12L11 14L15 10"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Hands-On Support</h4>
+                                <p class="text-gray-400">We walk the journey with you—minimizing disruption, maximizing team buy-in.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 p-4 bg-slate-800 rounded-lg">
+                        <p class="text-gray-300 italic">"We automated core operations and saved 40% on costs—our team is now future-proof."</p>
+                    </div>
+                </div>
+                
+                <div class="space-y-8">
+                    <h2 class="text-4xl lg:text-5xl font-black text-white">Digital Transformation Consulting</h2>
+                    <p class="text-xl text-gray-400">
+                        Modernize, automate, and digitally future-proof your business with AI-powered efficiency tools.
+                    </p>
+                    
+                    <div class="grid grid-cols-3 gap-4">
+                        <div class="text-center">
+                            <div class="text-3xl font-black text-brand-primary">40%</div>
+                            <div class="text-sm text-gray-500">Cost Reduction</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-black text-brand-primary">10+</div>
+                            <div class="text-sm text-gray-500">AI Solutions Delivered</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-black text-brand-primary">100%</div>
+                            <div class="text-sm text-gray-500">Tailored Approach</div>
+                        </div>
+                    </div>
+                    
+                    <a href="contact.html" class="btn-primary">Book Digital Readiness Audit</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agile Project Leadership -->
+    <section id="agile" class="py-20 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-black text-white mb-6">Agile Project Leadership</h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+                    Get products and initiatives to market fast—with stakeholder buy-in and complete visibility.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8">
+                <div class="bg-slate-950 rounded-xl p-8 border border-slate-700">
+                    <h3 class="text-2xl font-bold text-brand-primary mb-6">For Startups</h3>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-brand-primary rounded-full mt-2 mr-3"></span>
+                            MVP planning/launch: build what matters—nothing more
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-brand-primary rounded-full mt-2 mr-3"></span>
+                            Instill true agile DNA before bad habits take hold
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-brand-primary rounded-full mt-2 mr-3"></span>
+                            Learn to course-correct without losing velocity
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-slate-950 rounded-xl p-8 border border-slate-700">
+                    <h3 class="text-2xl font-bold text-brand-primary mb-6">For MSMEs</h3>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-brand-primary rounded-full mt-2 mr-3"></span>
+                            Transition from "waterfall" to nimble delivery
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-brand-primary rounded-full mt-2 mr-3"></span>
+                            Prioritize and de-risk projects—stop missed deadlines
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-brand-primary rounded-full mt-2 mr-3"></span>
+                            Upskill existing teams with hands-on agile training
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-slate-950 rounded-xl p-8 border border-slate-700">
+                    <h3 class="text-2xl font-bold text-brand-primary mb-6">For Enterprises</h3>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-brand-primary rounded-full mt-2 mr-3"></span>
+                            Rescue troubled projects and velocity plateaus
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-brand-primary rounded-full mt-2 mr-3"></span>
+                            Align cross-functional stakeholders with high complexity
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-brand-primary rounded-full mt-2 mr-3"></span>
+                            Enterprise-scale change management and delivery
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <div class="bg-slate-950 rounded-xl p-8 border border-slate-700 max-w-2xl mx-auto">
+                    <p class="text-gray-300 italic mb-4">
+                        "From misaligned sprints to a top-performing team—Agile transformation that stuck."
+                    </p>
+                    <a href="contact.html" class="btn-primary">Schedule Agile Discovery Call</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Solutions -->
+    <section id="tech" class="py-20 bg-slate-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-black text-white mb-6">Tech-Driven Business Solutions</h2>
+                <p class="text-xl text-gray-400">Transform Your Business with Digital Innovation</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- SaaS & Product Development -->
+                <div class="bg-slate-900 rounded-xl p-8 border border-slate-700">
+                    <h3 class="text-2xl font-bold text-brand-primary mb-6">SaaS & Product Development</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-brand-primary rounded-full mt-2"></div>
+                            <p class="text-gray-400"><strong>Rapid MVP Launch:</strong> Design and build your minimum viable product for fast market validation.</p>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-brand-primary rounded-full mt-2"></div>
+                            <p class="text-gray-400"><strong>Scalable Automation Tools:</strong> Streamline reporting, onboarding, and core processes.</p>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-brand-primary rounded-full mt-2"></div>
+                            <p class="text-gray-400"><strong>Tailored Digital Solutions:</strong> Tools that grow with your business—no generic features.</p>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="btn-primary mt-6">Start My Product Build</a>
+                </div>
+                
+                <!-- AI-Enabled Process Optimization -->
+                <div class="bg-slate-900 rounded-xl p-8 border border-slate-700">
+                    <h3 class="text-2xl font-bold text-brand-primary mb-6">AI-Enabled Process Optimization</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-brand-primary rounded-full mt-2"></div>
+                            <p class="text-gray-400"><strong>Automate & Accelerate:</strong> Use AI to streamline operations and reduce manual work.</p>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-brand-primary rounded-full mt-2"></div>
+                            <p class="text-gray-400"><strong>Achieve 30-40% Cost Reduction:</strong> Digital reengineering for measurable savings.</p>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-2 h-2 bg-brand-primary rounded-full mt-2"></div>
+                            <p class="text-gray-400"><strong>Seamless Integration:</strong> Low-risk deployment into current workflows.</p>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="btn-primary mt-6">Book Free AI Audit</a>
+                </div>
+            </div>
+            
+            <!-- Team Empowerment -->
+            <div class="mt-12 bg-slate-900 rounded-xl p-8 lg:p-12 border border-slate-700">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-3xl font-bold text-white mb-6">Team Empowerment & Workflow Automation</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-2 h-2 bg-brand-primary rounded-full mt-2"></div>
+                                <p class="text-gray-400"><strong>Develop Leaders, Build Culture:</strong> Leadership programs designed for today's challenges.</p>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <div class="w-2 h-2 bg-brand-primary rounded-full mt-2"></div>
+                                <p class="text-gray-400"><strong>Automate What Matters:</strong> Free your people from repetitive tasks.</p>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <div class="w-2 h-2 bg-brand-primary rounded-full mt-2"></div>
+                                <p class="text-gray-400"><strong>Unlock High-Velocity Performance:</strong> Sustainable systems for motivation and results.</p>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="btn-primary mt-8">Book Team Empowerment Call</a>
+                    </div>
+                    
+                    <div class="bg-slate-950 rounded-xl p-8 border border-slate-700">
+                        <h4 class="text-xl font-bold text-brand-primary mb-6">Why Work With Us?</h4>
+                        <ul class="space-y-3 text-gray-400">
+                            <li>• Proven frameworks and real-world results</li>
+                            <li>• Expertise blending coaching, technology, and strategy</li>
+                            <li>• Every solution focused on: Growth. Clarity. Confidence.</li>
+                        </ul>
+                        <div class="mt-6 p-4 bg-slate-800 rounded-lg">
+                            <p class="text-gray-300 italic text-center">"We don't just transform processes—we unlock your team's full potential."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology -->
+    <section class="py-20 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-black text-white mb-6">Our Proven Methodology</h2>
+                <p class="text-xl text-gray-400">A structured approach to sustainable business transformation</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-slate-950 rounded-xl p-8 border border-slate-700 text-center">
+                    <div class="w-16 h-16 bg-brand-primary rounded-full flex items-center justify-center mx-auto mb-6 text-slate-950 text-2xl font-bold">1</div>
+                    <h3 class="text-xl font-bold text-white mb-4">Discovery</h3>
+                    <p class="text-gray-400">Complimentary strategy session, digital readiness check, team audit</p>
+                </div>
+                
+                <div class="bg-slate-950 rounded-xl p-8 border border-slate-700 text-center">
+                    <div class="w-16 h-16 bg-brand-primary rounded-full flex items-center justify-center mx-auto mb-6 text-slate-950 text-2xl font-bold">2</div>
+                    <h3 class="text-xl font-bold text-white mb-4">Blueprint</h3>
+                    <p class="text-gray-400">Tailored action plan, co-created with your team and stakeholders</p>
+                </div>
+                
+                <div class="bg-slate-950 rounded-xl p-8 border border-slate-700 text-center">
+                    <div class="w-16 h-16 bg-brand-primary rounded-full flex items-center justify-center mx-auto mb-6 text-slate-950 text-2xl font-bold">3</div>
+                    <h3 class="text-xl font-bold text-white mb-4">Delivery</h3>
+                    <p class="text-gray-400">Hands-on coaching, custom digital implementation with full support</p>
+                </div>
+                
+                <div class="bg-slate-950 rounded-xl p-8 border border-slate-700 text-center">
+                    <div class="w-16 h-16 bg-brand-primary rounded-full flex items-center justify-center mx-auto mb-6 text-slate-950 text-2xl font-bold">4</div>
+                    <h3 class="text-xl font-bold text-white mb-4">Momentum</h3>
+                    <p class="text-gray-400">Progress tracking and continuous support for lasting results</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-brand-primary to-blue-600 relative overflow-hidden">
+        <div class="absolute inset-0 bg-slate-950/20"></div>
+        <div class="max-w-4xl mx-auto text-center px-6 relative z-10">
+            <h2 class="text-4xl lg:text-5xl font-black text-white mb-8">Ready to Transform?</h2>
+            <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+                Not sure where to start? Book a complimentary strategy session—we'll listen to your challenges and chart the clearest path forward.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="bg-white text-slate-950 px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition-all transform hover:scale-105">Schedule Free Consultation</a>
+                <a href="index.html" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-slate-950 transition-all transform hover:scale-105">Learn More About Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 py-16 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-4 gap-8">
+                <div class="lg:col-span-2">
+                    <img src="https://customer-assets.emergentagent.com/job_9f8d7f55-6f50-4e27-8fe8-358347e5ec7a/artifacts/9zexhgg2_02.png" alt="InnovInfo Logo" class="h-12 mb-6">
+                    <p class="text-gray-400 mb-6 max-w-md">
+                        Empowering businesses to achieve sustainable growth through people-first coaching and digital transformation.
+                    </p>
+                    <div class="space-y-2">
+                        <p class="text-gray-400"><span class="text-brand-primary">Email:</span> priyab@InnovInfoiq.com</p>
+                        <p class="text-gray-400"><span class="text-brand-primary">Phone:</span> +91 98-4040-8480</p>
+                        <p class="text-gray-400"><span class="text-brand-primary">Location:</span> Coimbatore, Tamil Nadu, India</p>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                    <div class="space-y-2">
+                        <a href="index.html" class="block text-gray-400 hover:text-brand-primary transition-colors">Home</a>
+                        <a href="about.html" class="block text-gray-400 hover:text-brand-primary transition-colors">About</a>
+                        <a href="#services" class="block text-gray-400 hover:text-brand-primary transition-colors">Services</a>
+                        <a href="contact.html" class="block text-gray-400 hover:text-brand-primary transition-colors">Contact</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Services</h4>
+                    <div class="space-y-2">
+                        <a href="#coaching" class="block text-gray-400 hover:text-brand-primary transition-colors">Strategic Coaching</a>
+                        <a href="#digital" class="block text-gray-400 hover:text-brand-primary transition-colors">Digital Transformation</a>
+                        <a href="#agile" class="block text-gray-400 hover:text-brand-primary transition-colors">Agile Leadership</a>
+                        <a href="#tech" class="block text-gray-400 hover:text-brand-primary transition-colors">Tech Solutions</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-800 mt-12 pt-8 text-center">
+                <p class="text-gray-500">&copy; 2025 InnovInfo. All rights reserved. | A unit of Nexbyte Solutions Pvt. Ltd.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Close mobile menu when clicking on a link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+        
+        // Smooth scrolling for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
